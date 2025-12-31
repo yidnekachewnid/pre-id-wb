@@ -1,0 +1,62 @@
+# version: "3"
+
+# services:
+#   web:
+#     build: .
+#     command: gunicorn nidcms.wsgi:application --bind 0.0.0.0:8000
+#     volumes:
+#       - .:/code
+#       - ./db.sqlite3:/code/db.sqlite3   
+#       - ./Images:/code/Images    
+#       - ./static:/code/static
+#     ports:
+#       - "8000:8000"
+
+#   waf:
+#     image: waf
+#     ports:
+#       - "80:80"
+#       - "443:443"
+#     volumes:
+#       - /home/administrator/docker-nginx-modsecurity/nginx/conf.d:/etc/nginx/conf.d
+#       - /home/administrator/docker-nginx-modsecurity/nginx/nginx.conf:/etc/nginx/nginx.conf
+#       - /home/administrator/docker-nginx-modsecurity/RESPONSE-999-EXCLUSION-RULES-AFTER-CRS.conf:/usr/local/coreruleset/rules/RESPONSE-999-EXCLUSION-RULES-AFTER-CRS.conf
+#       - /home/administrator/docker-nginx-modsecurity/nginx/conf.d/certs:/etc/nginx/certs
+#       - /home/administrator/docker-nginx-modsecurity/docker-nginx-modsecurity/modsec/main.conf:/etc/nginx/modsec/main.conf
+#       - /home/administrator/docker-nginx-modsecurity/modsec/modsecurity.conf:/etc/nginx/modsec/modsecurity.conf
+#       - ./403.html:/usr/share/nginx/html/403.html
+#       - ./Images:/usr/share/nginx/html/Images
+#       - ./static:/usr/share/nginx/html/static
+#     depends_on:
+#       - web
+
+
+# version: "3"
+
+# services:
+#   web:
+#     build: .
+#     command: gunicorn nidcms.wsgi:application --bind 0.0.0.0:8000
+#     volumes:
+#       - .:/code
+#     ports:
+#       - "8000:8000"
+
+#   waf:
+#     image: waf
+#     ports:
+#       - "80:80"
+#       - "443:443"
+#     volumes:
+#       - /home/administrator/website/nid-website-redesign/docker-nginx-modsecurity/nginx/conf.d:/etc/nginx/conf.d
+#       - /home/administrator/website/nid-website-redesign/docker-nginx-modsecurity/nginx/nginx.conf:/etc/nginx/nginx.conf
+#       - /home/administrator/website/nid-website-redesign/docker-nginx-modsecurity/RESPONSE-999-EXCLUSION-RULES-AFTER-CRS.conf:/usr/local/coreruleset/rules/RESPONSE-999-EXCLUSION-RULES-AFTER-CRS.conf
+#       - /home/administrator/website/nid-website-redesign/docker-nginx-modsecurity/nginx/conf.d/certs:/etc/nginx/certs
+#       - /home/administrator/website/nid-website-redesign/docker-nginx-modsecurity/docker-nginx-modsecurity/modsec/main.conf:/etc/nginx/modsec/main.conf
+#       - /home/administrator/website/nid-website-redesign/docker-nginx-modsecurity/modsec/modsecurity.conf:/etc/nginx/modsec/modsecurity.conf
+#       - ./403.html:/usr/share/nginx/html/403.html
+#       - ./static/:/static/
+#       - ./Images/:/Images/
+#     depends_on:
+#       - web
+

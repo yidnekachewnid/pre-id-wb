@@ -1,0 +1,38 @@
+# Fayda Digital ID Program (id.gov.et)
+
+> The official website for the **National Digital ID Program of Ethiopia**. Fayda Digital ID is the country's sole foundational biometric identification system, enabling access to government, financial, and social services. The purpose of this site is to provide registration, service, and policy information.
+
+## 🔑 Key Concepts & Program Components
+This section outlines the core policies and components of the Fayda Digital ID Program.
+
+* [Principles](https://id.gov.et/principles): The core values and guidelines governing the digital ID system, focusing on inclusion and data protection.
+* [Strategy](https://id.gov.et/strategy): The long-term plan for the enrollment and adoption of the Fayda ID across all sectors.
+* [Proclamations](https://id.gov.et/law): Direct links to the legal frameworks and digital identification laws backing the program.
+* [Datasets](https://id.gov.et/datasets): Information on the structure and governance of the identity data collected.
+* [World Bank Partnership](https://id.gov.et/worldbank): Details regarding the partnership and funding that supports the program's infrastructure.
+
+## 🔗 Critical Navigation & Services (Added Links)
+
+This section provides direct links to the site's main entry pages and user-facing services.
+
+* **[Home Page](https://id.gov.et/)**: The primary starting point and overview of the Fayda program.
+* **[About Fayda](https://id.gov.et/about)**: Detailed information about the program's mission, vision, and history.
+* **[Services Overview](https://id.gov.et/services)**: A list of all services enabled or requiring the Fayda Digital ID.
+* **[Benefits of Fayda](https://id.gov.et/benefits)**: Highlights the advantages of obtaining and using the digital ID.
+* **[Latest News](https://id.gov.et/news)**: Official updates and press releases from the National ID Program.
+* **[Enrollment Locations](https://id.gov.et/locations)**: Where residents can physically go to register for their Fayda ID.
+* **[Help Center](https://id.gov.et/help)**: Access to customer support, contact methods, and general assistance.
+* **[Enrollment Guide](https://id.gov.et/enrollment)**: Step-by-step instructions on how residents can register to obtain their Fayda ID.
+* **[Update Your Fayda ID](https://id.gov.et/update)**: Instructions for users on how to correct or update their demographic information.
+* [Card Print Service](https://id.gov.et/cardprint): Information on how to request a physical ID card.
+* [Frequently Asked Questions](https://id.gov.et/faq): The most comprehensive collection of general questions and answers.
+
+## 💻 Technical & Partner Resources
+
+This section targets developers, partners, and relying parties who integrate with the Fayda platform.
+
+* [Relying Party Documentation](https://id.gov.et/relying-party): Essential resources for banks, telecom companies, and other organizations integrating Fayda for authentication.
+* [Authentication Guide](https://id.gov.et/authentication): Technical specifications and APIs for verifying a Fayda ID.
+* [API Documentation](https://id.gov.et/API): The public application programming interface (API) reference.
+* [Specifications](https://id.gov.et/nidspecifications): Detailed technical documents on the ID system architecture.
+

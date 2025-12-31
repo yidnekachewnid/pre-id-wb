@@ -1,0 +1,84 @@
+{
+    "Ethio tele com": [
+        { "city": "Ethio Telecom", "SC": "Every ethiotelecom branches" }
+    ],
+    "BOA": [
+        { "city": "BOA", "SC": "Kirkos, Infront of Kirkos Church" },
+        { "city": "BOA", "SC": "Saitemhret road, Meridian Convention center" },
+        { "city": "BOA", "SC": "Kera (downtown building ) gofa branch " },
+        { "city": "BOA", "SC": "Ayat (yanet hospital)" },
+        { "city": "BOA", "SC": "Kirkos, Infront of Kirkos Church" },
+        {
+            "city": "BOA",
+            "SC": "Merkato branch (negat birhan building"
+        },
+        {
+            "city": "BOA",
+            "SC": "Ayer tena Dr Catrin Hamlin Branch"
+        },
+        {
+            "city": "BOA",
+            "SC": "lebu branch"
+        },
+        {
+            "city": "BOA",
+            "SC": "Autobis tera branch (YZ building )"
+        }
+    ],
+    "Hibret": [
+        { "city": "Hibret", "SC": "Ayat Get Building, G/floor " },
+        { "city": "Hibret", "SC": "Mexico Hiber Tower (HeadQuarter)" }
+    ],
+    "Oromia Bank": [
+        {
+            "city": "Oromia",
+            "SC": "Mexico Kass grand mall G/floor (genet hotel)"
+        },
+        { "city": "Oromia", "SC": "Africa road (HeadQuarter)" },
+        {
+            "city": "Oromia",
+            "SC": "Mesalemiya branch"
+        }
+    ],
+    "Dashen": [
+        { "city": "Dashen", "SC": "Balcha (lideta)" },
+        { "city": "Dashen", "SC": "Derertu tulu (Ayat)" },
+        { "city": "Dashen", "SC": "Lamberet menaharia" },
+        { "city": "Dashen", "SC": "Kera branch around Noc" }
+    ],
+    "Coop": [
+        {
+            "city": "Coop",
+            "SC": "Gulele Medhanialem"
+        },
+        { "city": "Coop", "SC": "Ayertena Branch" },
+        { "city": "Coop", "SC": "Bole Medhanialem" },
+        { "city": "Coop", "SC": "Megenagna" },
+        { "city": "Coop", "SC": "Kality Menahariya (Rarta building)" },
+        { "city": "Coop", "SC": "Jemo -1 branch" }
+    ],
+    "Enat Bank": [
+        {
+            "city": "Enat",
+            "SC": "Gerji (sunshine) Gfloor"
+        },
+        { "city": "Enat", "SC": "Jemo Branch (jemo1, 67 Mazoriya)" }
+    ],
+    "NIB": [
+        { "city": "NIB", "SC": "Saris abo" },
+        { "city": "NIB", "SC": "Gotera (Agona)" },
+        { "city": "NIB", "SC": "4Kilo" },
+        { "city": "NIB", "SC": "Tana" }
+    ],
+    "CBE": [
+        { "city": "CBE", "SC": " Addisu Gebeya Branch(Sheger) Branch" },
+        { "city": "CBE", "SC": "Bole Matemiya Branch" },
+        { "city": "CBE", "SC": "Ferensay Gurara (Kidane mhret) Branch" },
+        { "city": "CBE", "SC": " Akaki Branch" }
+    ],
+    "Post Office": [
+        { "city": "Post Office", "SC": "4Kilo" },
+        { "city": "Post Office", "SC": "Bethel" },
+        { "city": "Post Office", "SC": "Mesob" }
+    ]
+}

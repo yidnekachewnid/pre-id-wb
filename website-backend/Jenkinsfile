@@ -1,0 +1,67 @@
+pipeline {
+   agent any
+
+   environment {
+      // Declare environment variables
+      SCANNER_HOME = tool name: 'SonarQube Scanner'
+      PROJECT_NAME = 'NID-webcms'
+      NEXUS_REPO_URL = '172.18.12.30:8082/repository/fayda-docker-hosted/'
+      NEXUS_AUTH = 'cHVibGlzaDpwdWJsaXNoIVFBWg=='
+      // DOCKER_USER = "admin"
+      // DOCKER_PASSWORD = "admin"
+      DOCKER_IMAGE_NAME = 'webcms:latest'
+      DOCKER_CREDENTIALS = credentials('nexus-username')
+   }
+
+   stages {
+      stage('Checkout Code') {
+         steps {
+            checkout scm
+         }
+      }
+
+      stage('Quality Check') {
+         steps {
+            withSonarQubeEnv('sonar-server') {
+               sh """#!/bin/bash
+ $SCANNER_HOME/bin/sonar-scanner \\
+ -Dsonar.projectName=$PROJECT_NAME \\
+ -Dsonar.projectKey=$PROJECT_NAME \\
+ -Dsonar.sources=.
+ """
+            }
+         }
+      }
+
+      stage('Approval') {
+         steps {
+            input(id: 'approval', message: 'Proceed after Quality Check?', ok: 'Proceed')
+         }
+      }
+
+      stage('Build') {
+         steps {
+            sh "docker build . -t $DOCKER_IMAGE_NAME"
+         }
+      }
+
+      stage('Run Migrations') {
+         steps {
+            sh "docker run $DOCKER_IMAGE_NAME python manage.py makemigrations"
+            sh "docker run $DOCKER_IMAGE_NAME python manage.py migrate"
+         }
+      }
+
+      stage('Publish') {
+          steps {
+                withCredentials([usernamePassword(credentialsId: 'nexus-username', passwordVariable: 'DOCKER_PASSWORD', usernameVariable: 'DOCKER_USER')]) {
+                    sh '''
+                        docker tag $DOCKER_IMAGE_NAME $NEXUS_REPO_URL$DOCKER_IMAGE_NAME
+                        echo "$DOCKER_PASSWORD" | docker login -u "$DOCKER_USER" --password-stdin $NEXUS_REPO_URL
+                        docker push $NEXUS_REPO_URL$DOCKER_IMAGE_NAME
+                    '''
+                }
+            }
+      }
+   }
+}

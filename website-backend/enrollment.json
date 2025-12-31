@@ -1,0 +1,52 @@
+{
+    "data": [
+        {
+            "image_url": "/files/photo_2023-04-19_17-02-03.jpg",
+            "id": 0,
+            "text": "<div class=\"ql-editor read-mode\"><p style=\"text-align: justify;\"><span style=\"background-color: transparent; color: rgb(0, 0, 0);\">Once the individual is uniquely identified, the Fayda platform will issue a randomly generated 12-digit Fayda Identification Number (FIN). The individual will receive this number via their selected form of delivery i.e. SMS text through phone and email address.&nbsp;</span></p><p style=\"text-align: justify;\"><br></p></div>",
+            "title": "Unique Identification Issuance\t",
+            "title_amh": "የልዩ ቁጥር መሰጠት",
+            "text_amh": "<div class=\"ql-editor read-mode\"><p style=\"text-align: justify;\"><span style=\"background-color: transparent; color: rgb(0, 0, 0);\">አንድ ጊዜ&nbsp;ግለሰቡ በልዩ ሁኔታ ከተለየ በኋላ የፋይዳ ሲስተም ለተመዝጋቢው ባለ 12 አሀዝ የዲጂታል መለያ ቁጥር ያፈጥርለታል። ግለሰቡም ይህን ልዩ ቁጥር በመረጠው መልኩ በፁሁፍ መልእክት ወይም በኢሜይል አድራሻው ይላክለታል። </span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">የታተመ መታወቂያ&nbsp;ለሚፈልጉ ነዋሪዎች የካርድ ሕትመት አማራጭ የምናዘጋጅ ይሆናል።&nbsp;</span></p><p><br></p></div>"
+        },
+        {
+            "image_url": "/files/photo_2023-04-19_15-35-53.jpg",
+            "id": 0,
+            "text": "<div class=\"ql-editor read-mode\"><p style=\"text-align: justify;\"><span style=\"background-color: transparent; color: rgb(0, 0, 0);\">After registration</span>,<span style=\"background-color: transparent; color: rgb(0, 0, 0);\"> the Fayda Platform will do verification of the received data and conduct a deduplication process through the database. The deduplication process will ensure no individual can have two Digital Identification.</span></p><p style=\"text-align: justify;\"><br></p></div>",
+            "title": "Validation",
+            "title_amh": "ማረጋገጥ",
+            "text_amh": "<div class=\"ql-editor read-mode\"><p><span style=\"background-color: transparent; color: rgb(0, 0, 0);\">ከተመዘገበ በኋላ የፋይዳ ሲስተም የተቀበለውን መረጃ ማረጋገጥ እና በመረጃ ቋቱ በኩል የድግግሞሽ ማጣራት ሂደትን ያካሂዳል። የድግግሞሽ ማጣራት ሂደቱ ማንም ግለሰብ ሁለት የፋይዳ ዲጂታል መታወቂያ እንዳይኖረው ያረጋግጣል።</span></p><p><br></p></div>"
+        },
+        {
+            "image_url": "/files/photo_2023-04-19_16-59-55.jpg",
+            "id": 0,
+            "text": "<div class=\"ql-editor read-mode\"><p><span style=\"background-color: transparent; color: rgb(0, 0, 0);\">The demographic data and biometric information is collected, solely for the purpose of uniquely identifying the individual. With the principle of collecting minimal data, the following data have been identified as the crucial information needed. Demographic data required are Full name, Date of Birth, Gender, Nationality, and Current Address. Biometric data required are fingerprint, iris, and face Photo. Other fields such as Phone Number, Email Address&nbsp;are optionally used to deliver FIN&nbsp;(Fayda Identification Number).&nbsp;</span></p><p><br></p></div>",
+            "title": "Data Collection\t\t\t\t \t\t\t\t",
+            "title_amh": "መረጃ መሰብሰብ ",
+            "text_amh": "<div class=\"ql-editor read-mode\"><p style=\"text-align: justify;\"><span style=\"background-color: transparent; color: rgb(0, 0, 0);\">የስነ ሕዝብ እና የባዮሜትሪክ መረጃ አንድን ሰው ልዩ መሆኑን ለማረጋገጥ አላማ ብቻ ይሰበሰባል። አስፈላጊውን መረጃን መሰብሰብ በሚል መርህ የሚከተለው መረጃ ብቻ እንደ አስፈላጊ መረጃ ተለይቷ። እነዚህም የስነ-ሕዝብ መረጃ (ሙሉ ስም፣ የትውልድ ቀን፣ ጾታ፣ ዜግነት እና አሁናዊ አድራሻ) እና የባዮሜትሪክ መረጃ (የጣት አሻራ፣ የአይን አይሪስ ስካን እና የፊት ፎቶ) ናቸው። እንደ ስልክ ቁጥር፣ ኢሜል አድራሻ ያሉ ሌሎች አማራጭ መረጃዎች የፋይዳ መለያ ቁጥርን ለማድረስ ያገለግላሉ።</span></p><p><br></p></div>"
+        },
+        {
+            "image_url": "/files/proof.png",
+            "id": 0,
+            "text": "<div class=\"ql-editor read-mode\"><p><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">Ahead of registration on the Fayda platform, the individual must show a document that serves as proof of identity and address. Individuals can use various documents such as Kebele ID, Residence ID, Passport, Birth Certificate, and others. Refer to </span><u style=\"color: rgb(17, 85, 204); background-color: transparent;\"><a href=\"http://id.et/proof\" rel=\"noopener noreferrer\">id.et/proof</a></u><span style=\"color: rgb(0, 0, 0); background-color: transparent;\"> to see all the acceptable documents. </span></p><p><br></p></div>",
+            "title": "Proof of Identity",
+            "title_amh": "የማንነት ማረጋገጫ",
+            "text_amh": "<div class=\"ql-editor read-mode\"><p><span style=\"background-color: transparent; color: rgb(0, 0, 0);\">አንድ ግለሰብ ለፋይዳ ከመመዝገቡ በፊት ግለሰቡ የማንነት እና አድራሻ ማረጋገጫ ሆኖ የሚያገለግል ሰነድ ይዞ መቅረብ አለበት። ተመዝጋቢው የተለያዩ ሰነዶችን ለምሳሌ የቀበሌ መታወቂያ፣ የመኖሪያ መታወቂያ፣ ፓስፖርት፣ የልደት የምስክር ወረቀት እና ሌሎችንም መጠቀም ይችላሉ። ሁሉንም ተቀባይነት ያላቸው ሰነዶች ለማየት </span><u style=\"background-color: transparent; color: rgb(17, 85, 204);\"><a href=\"http://id.et/proof\" rel=\"noopener noreferrer\">id.et/proof </a></u><span style=\"background-color: transparent; color: rgb(0, 0, 0);\">ን ይመልከቱ።</span></p><p><br></p></div>"
+        },
+        {
+            "image_url": "/files/photo_2022-05-18_17-56-40.jpg",
+            "id": 0,
+            "text": "<div class=\"ql-editor read-mode\"><p style=\"text-align: justify;\"><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">A consent form is prepared to be filled by the registrants to obtain permission from an individual before collecting and using their demographic data and biometric information before registering.&nbsp;</span></p><p style=\"text-align: justify;\"><br></p></div>",
+            "title": "Informed Consent \t \t\t",
+            "title_amh": "በስምምነት የሚፈጸም የፈቃደኝነት ቅጽ\t\t",
+            "text_amh": "<div class=\"ql-editor read-mode\"><p><span style=\"background-color: transparent; color: rgb(0, 0, 0);\">የአንድ ግለሰብ የስነ-ሕዝብ እና የባዮሜትሪክ&nbsp;መረጃው ከመሰብሰቡ እና ጥቅም ላይ ከመዋሉ በፊት&nbsp;የግለሰቡን ፈቃደኝነቱን የሚገልፅ&nbsp;በግል የስምምነት ቅጽ በተመዝጋቢው ተሞልቶ እና ተፈርሞ እንዲቀርብ&nbsp;ይደረጋል።</span></p><p><br></p></div>"
+        },
+        {
+            "image_url": "/files/photo_2023-04-13_16-29-39.jpg",
+            "id": 1,
+            "text": "<div class=\"ql-editor read-mode\"><p style=\"text-align: justify;\"><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">The National ID Program enrollment is a free-will activity individuals perform of their own accord. Ahead of registration, a public awareness session is conducted with concerned parties.&nbsp;</span></p><p style=\"text-align: justify;\"><br></p></div>",
+            "title": "Information Provision",
+            "title_amh": "የመረጃ አቅርቦት\t \t\t\t\t",
+            "text_amh": "<div class=\"ql-editor read-mode\"><p><span style=\"background-color: transparent; color: rgb(0, 0, 0);\">የብሔራዊ መታወቂያ ፕሮግራም ምዝገባ ግለሰቦች በራሳቸው ፈቃድ የሚያከናውኑት&nbsp;በፈቃደኝነት ላይ ተመስርቶ የሚከናወን ተግባር ነው። ከምዝገባ በፊትም ከሚመለከታቸው አካላት ጋር የህብረተሰብ የግንዛቤ ማስጨበጫ መድረኮች ይካሄዳሉ።</span></p></div>"
+        }
+    ]
+}

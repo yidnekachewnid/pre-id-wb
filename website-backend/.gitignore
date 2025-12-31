@@ -1,0 +1,51 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Swap files
+*.swp
+*.swo
+
+# Log files
+*.log
+*.xlsx
+
+# Database files
+# *.sqlite3
+db.sqlite3
+
+# Media files (if stored outside static directory)
+Images/
+static/
+
+
+# Virtual environment
+cmsenv/
+.cmsenv
+cms/
+
+
+# Project configuration
+settings_local.py
+
+# Static files (if not managed by a CDN)
+# assets/
+
+# Secret keys and sensitive information
+secret_key.txt
+# *.env
+
+# IDE/Editor specific
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.pyproj
+*.komodoproject
+
+# Django migrations
+**/migrations/
+
+
+

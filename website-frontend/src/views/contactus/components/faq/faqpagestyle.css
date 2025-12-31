@@ -1,0 +1,79 @@
+.paginate-container {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.page, .next-button, .previous-button {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 8px 12px;
+  background-color: white;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.next-button:hover {
+  background-color: #f0f0f0;
+}
+
+.previous-button:hover {
+  background-color: #f0f0f0;
+}
+
+.page-link {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.active-page {
+  background-color: #a3f5f3;
+  color: white !important;
+  font-weight: bold;
+  border-color: #007bff;
+}
+
+.break {
+  padding: 8px 12px;
+  color: #888;
+}
+
+.break-link {
+  text-decoration: none;
+}
+
+.page:disabled,
+.page.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* .next-button{
+    border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 8px 12px;
+  background-color: white;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.next-button:hover {
+  background-color: #f0f0f0;
+}
+
+.previous-button{
+    border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 8px 12px;
+  background-color: white;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.previous-button:hover {
+  background-color: #f0f0f0;
+} */

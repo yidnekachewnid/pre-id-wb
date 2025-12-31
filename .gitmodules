@@ -1,0 +1,6 @@
+[submodule "website-backend"]
+	path = website-backend
+	url = https://gitlab.fayda.et/user-facing-services/nid-website-cms
+[submodule "website-frontend"]
+	path = website-frontend
+	url = https://gitlab.fayda.et/user-facing-services/nid-website

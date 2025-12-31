@@ -1,0 +1,105 @@
+{
+    "tigray.": ["Western", "Southern"],
+    "tigray": [
+        "North Western",
+
+        "Central",
+        "Eastern",
+        "Mekele",
+        "South Eastern"
+    ],
+    "afar": [
+        "kilbet rasu",
+        "awsi rasu",
+        "fanti rasu",
+        "hari rasu",
+        "gabi rasu"
+    ],
+    "amhara": [
+        "north wollo",
+        "south wollo",
+
+        "west gondar",
+        "south gondar",
+        "north gondar",
+        "central gondar",
+        "wag hemra",
+        "east gojjam",
+        "agew awi",
+        "west gojjam",
+        "north shewa(amhara)",
+        "oromia zone"
+    ],
+    "benishangul-gumuz": ["metekel", "asosa", "kamashi", "mao komo"],
+    "somali": [
+        "fafan",
+        "sitti",
+        "dollo",
+        "jarar",
+        "shabelle",
+        "nogob",
+        "erer",
+        "korahe",
+        "liben",
+        "afder",
+        "dhawa"
+    ],
+    "oromia": [
+        "west hararghe",
+        "east hararghe",
+        "bale",
+        "east bale",
+        "arsi",
+        "west arsi",
+        "guji",
+        "west guji",
+        "east shewa",
+        "borena",
+        "north shewa (oromia)",
+        "south west shewa",
+        "west shewa",
+        "horo guduru welega",
+        "finfine special zone",
+        "illubabor",
+        "jimma",
+        "west welega",
+        "east welega",
+        "buno bedele",
+        "kelam welega"
+    ],
+    "gambela": ["anuak", "itang", "nuer", "mezhenger"],
+    "harari": ["harari"],
+    "south west ethiopia peoples": [
+        "dawro",
+        "keffa",
+        "konta",
+        "sheka",
+        "bench sheko",
+        "mirab omo"
+    ],
+    "south ethiopia regional state": [
+        "gofa",
+        "wolayita",
+        "derashe",
+        "gamo",
+        "amaro",
+        "burji",
+        "south omo",
+        "alle",
+        "basketo",
+        "ari",
+        "konso",
+        "gedeo"
+    ],
+    "chartered cities": ["dire dawa", "addis ababa"],
+    "sidama": ["sidama"],
+
+    "central ethiopia regional state": [
+        "gurage",
+        "yem",
+        "silt'e",
+        "Hadiya",
+        "Halaba",
+        "Kembata Tembaro"
+    ]
+}

@@ -1,0 +1,211 @@
+{
+    "Addis Ababa": [
+        { "city": "Addis Ababa", "SC": "A/Gebeya Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "A/Gebeya Woreda" },
+        { "city": "Addis Ababa", "SC": "Akaki 1 Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Akaki 1 Woreda" },
+        { "city": "Addis Ababa", "SC": "Akaki 2 Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Akaki 2 Woreda" },
+        {
+            "city": "Addis Ababa",
+            "SC": "Alamziye Meda Ethio tele Service center"
+        },
+        { "city": "Addis Ababa", "SC": "Alamziye Meda Woreda" },
+        { "city": "Addis Ababa", "SC": "Alemgena Woreda" },
+        { "city": "Addis Ababa", "SC": "Arada Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Arada Woreda" },
+        { "city": "Addis Ababa", "SC": "Ashewa Meda Woreda" },
+        { "city": "Addis Ababa", "SC": "Stadium Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Asko Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Asko Woreda" },
+        { "city": "Addis Ababa", "SC": "Autobis Tera Woreda" },
+        {
+            "city": "Addis Ababa",
+            "SC": "Autobis Tera Ethio tele Service center"
+        },
+        { "city": "Addis Ababa", "SC": "Ayat Adebabay Woreda" },
+        {
+            "city": "Addis Ababa",
+            "SC": "Ayat Adebabay Ethio tele Service center"
+        },
+        { "city": "Addis Ababa", "SC": "Ayat CMC Woreda" },
+        { "city": "Addis Ababa", "SC": "Ayat CMC Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Ayer Tena Woreda" },
+        { "city": "Addis Ababa", "SC": "Ayer Tena Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Bambis Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Betel Woreda" },
+        { "city": "Addis Ababa", "SC": "Betel Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "TPO Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Bole Medhanialem Woreda" },
+        {
+            "city": "Addis Ababa",
+            "SC": "Bole Medhanialem Ethio tele Service center"
+        },
+        { "city": "Addis Ababa", "SC": "Summit 72 Woreda" },
+        { "city": "Addis Ababa", "SC": "Kotebie Woreda" },
+        { "city": "Addis Ababa", "SC": "Figa Woreda" },
+        { "city": "Addis Ababa", "SC": "Figa Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Gurdshola Woreda" },
+        { "city": "Addis Ababa", "SC": "Gurdshola Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Gerji Woreda" },
+        { "city": "Addis Ababa", "SC": "Gerji Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Hayahulet Woreda" },
+        { "city": "Addis Ababa", "SC": "Hayahulet SC" },
+        { "city": "Addis Ababa", "SC": "Ferensay Woreda" },
+        { "city": "Addis Ababa", "SC": "Ferensay Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Bole Novice Woreda" },
+        { "city": "Addis Ababa", "SC": "Weha Lemat Woreda" },
+        { "city": "Addis Ababa", "SC": "6 killo Woreda" },
+        { "city": "Addis Ababa", "SC": "Saris Woreda" },
+        { "city": "Addis Ababa", "SC": "Saris Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Jemo Woreda" },
+        { "city": "Addis Ababa", "SC": "Jemo Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Kality Woreda" },
+        { "city": "Addis Ababa", "SC": "Kality Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Kolfe Keranio Woreda" },
+        {
+            "city": "Addis Ababa",
+            "SC": "Kolfe Keranio Ethio tele Service center"
+        },
+        { "city": "Addis Ababa", "SC": "Kechene Woreda" },
+        { "city": "Addis Ababa", "SC": "Kechene Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Shiromeda Woreda" },
+        { "city": "Addis Ababa", "SC": "Shiromeda Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Lebu Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Nifas Silk Woreda" },
+        { "city": "Addis Ababa", "SC": "Nifas Silk Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Shegole Woreda" },
+        { "city": "Addis Ababa", "SC": "Shegole Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Akaki Kaliti Woreda" },
+        {
+            "city": "Addis Ababa",
+            "SC": "Akaki Kaliti Ethio tele Service center"
+        },
+        { "city": "Addis Ababa", "SC": "Teklehaimanot Woreda" },
+        { "city": "Addis Ababa", "SC": "Enkulal Fabrica Woreda" },
+        { "city": "Addis Ababa", "SC": "Megenagna Woreda" },
+        { "city": "Addis Ababa", "SC": "Geja Sefer Woreda" },
+        { "city": "Addis Ababa", "SC": "Geja Sefer Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Merkato 2 Woreda" },
+        { "city": "Addis Ababa", "SC": "Torhailoch Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Kolfe Woreda" },
+        { "city": "Addis Ababa", "SC": "Kolfe Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Mesalemiya Woreda" },
+        { "city": "Addis Ababa", "SC": "Lideta Woreda" },
+        { "city": "Addis Ababa", "SC": "Lideta Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Kirkos Ethio tele Service center" },
+        { "city": "Addis Ababa", "SC": "Bole Michael Woreda" },
+        {
+            "city": "Addis Ababa",
+            "SC": "Bole Michael Ethio tele Service center"
+        },
+        { "city": "Addis Ababa", "SC": "Meskel Flower Woreda" },
+        {
+            "city": "Addis Ababa",
+            "SC": "Meskel Flower Ethio tele Service center"
+        },
+        { "city": "Addis Ababa", "SC": "Shegole Ethio tele Service center" }
+    ],
+    "Oromia": [
+        { "city": "Adama", "SC": "Adama Ethio tele Service center" },
+        { "city": "Adama", "SC": "Adama Ethio tele Service center" },
+        { "city": "Ambo", "SC": "Ambo Ethio tele Service center" },
+        { "city": "Bale Robe", "SC": "Bale Robe Ethio tele Service center" },
+
+        { "city": "Batu", "SC": "Batu Ethio tele Service center" },
+        { "city": "Bedele", "SC": "Bedele Ethio tele Service center" },
+        { "city": "Bishoftu", "SC": "Bishoftu Ethio tele Service center" },
+        { "city": "Ghimbi", "SC": "Ghimbi Ethio tele Service center" },
+        { "city": "Jimma", "SC": "Jimma Ethio tele Service center" },
+        { "city": "Meki", "SC": "Meki Ethio tele Service center" },
+        { "city": "Modjo", "SC": "Modjo Ethio tele Service center" },
+        { "city": "Sendafa", "SC": "Sendafa Ethio tele Service center" },
+        { "city": "Shashemene", "SC": "Shashemene Ethio tele Service center" },
+        { "city": "Holeta", "SC": "Holeta Ethio tele Service center" },
+
+        { "city": "Dilla", "SC": "Dilla Ethio tele Service center" },
+
+        { "city": "Weliso", "SC": "Woliso Ethio tele Service center" },
+        { "city": "Hossana", "SC": "Hossana Ethio tele Service center" },
+        { "city": "Awash 7", "SC": "Awash 7 Woreda" }
+    ],
+    "Tigray": [
+        { "city": "Adigrat", "SC": "Adigrat Ethio tele Service center" },
+        { "city": "Mekelle", "SC": "Adiha Edaga Ethio tele Service center" },
+        { "city": "Axum", "SC": "Axum Ethio tele Service center" },
+        { "city": "Maichew", "SC": "Maichew Ethio tele Service center" },
+        { "city": "Quiha", "SC": "Quiha Ethio tele Service center" }
+    ],
+
+    "Amhara": [
+        { "city": "Bahir Dar", "SC": "Bahir Dar Ethio tele Service center" },
+        { "city": "Bichena", "SC": "Bichena Ethio tele Service center" },
+        { "city": "Chilga", "SC": "Chilga Ethio tele Service center" },
+        { "city": "Gondar", "SC": "Gondar Ethio tele Service center" },
+        { "city": "Woldia", "SC": "Woldia Ethio tele Service center" },
+        {
+            "city": "Debre Birhan",
+            "SC": "Debre Birhan Ethio tele Service center"
+        },
+        { "city": "Kemissie", "SC": "Kemissie Ethio tele Service center" },
+        { "city": "Lalibela", "SC": "Lalibela Ethio tele Service center" },
+        {
+            "city": "Debre Markos",
+            "SC": "Debre Markos Ethio tele Service center"
+        },
+        {
+            "city": "Debre Tabor",
+            "SC": "Debre Tabor Ethio tele Service center"
+        },
+        { "city": "Chagni", "SC": "Chagni Ethio tele Service center" },
+        {
+            "city": "Finote Selam",
+            "SC": "Finote Selam Ethio tele Service center"
+        },
+        { "city": "Bati", "SC": "Bati Ethio tele Service center" },
+        { "city": "Dangila", "SC": "Dangila Ethio tele Service center" }
+    ],
+
+    "Afar": [
+        { "city": "Semera", "SC": "Semera Woreda " },
+        { "city": "Logiya", "SC": "Logiya Woreda" },
+        { "city": "Kebridahar", "SC": "Kebridahar Ethio tele Service center" }
+    ],
+    "Somali": [
+        { "city": "Jigjiga", "SC": "Jigjiga Ethio tele Service center" },
+        { "city": "Gode", "SC": "Gode Ethio tele Service center" }
+    ],
+    "Harari": [{ "city": "Harar", "SC": "Harar Ethio tele Service center" }],
+    "Dire Dawa": [
+        { "city": "Dire Dawa", "SC": "Dire Dawa Ethio tele Service center" }
+    ],
+    "Sheger": [
+        { "city": "Sheger", "SC": "Alemgena Ethio tele Service center" },
+        { "city": "Sheger", "SC": "Arada Ethio tele Service center" },
+        { "city": "Sheger", "SC": "Ashewa Meda Ethio tele Service center" },
+        { "city": "Sheger", "SC": "Gelan Ethio tele Service center" },
+        { "city": "Sheger", "SC": "Burayou Ethio tele Service center" },
+        { "city": "Sheger", "SC": "Wolete Ethio tele Service center" }
+    ],
+    "Benishangul-Gumuz": [
+        { "city": "Assosa", "SC": "Assosa Ethio tele Service center" }
+    ],
+    "Sidama": [
+        { "city": "Hawassa", "SC": "Hawassa Ethio tele Service center" }
+    ],
+    "Southern Nations, Nationalities, and Peoples' Region (SNNPR)": [
+        { "city": "Arbaminch", "SC": "Arbaminch Ethio tele Service center" },
+        { "city": "Bambase", "SC": "Bambase Ethio tele Service center" },
+        { "city": "Bensa", "SC": "Bensa Ethio tele Service center" },
+        { "city": "Yirgalem", "SC": "Yirgalem Ethio tele Service center" },
+        {
+            "city": "Wolayta Sodo",
+            "SC": "Wolayta Sodo Ethio tele Service center"
+        },
+        { "city": "Welekite", "SC": "Welekite Ethio tele Service center" },
+        { "city": "Jinka", "SC": "Jinka Ethio tele Service center" },
+        { "city": "Mizan", "SC": "Mizan Ethio tele Service center" },
+        { "city": "Butajira", "SC": "Butajira Ethio tele Service center" },
+        { "city": "Durame", "SC": "Durame Ethio tele Service center" }
+    ]
+}

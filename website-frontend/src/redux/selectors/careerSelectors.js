@@ -1,0 +1,1 @@
+export const getCareer = (state) => state.careerReducer.careerList;

@@ -1,0 +1,31 @@
+version: "3"
+
+services:
+  web:
+    build: .
+    volumes:
+      - ./website-backend/db.sqlite3:/code/db.sqlite3
+      - ./website-backend/Images:/code/Images
+      - ./website-backend/sms_send.log:/code/sms_send.log
+    ports:
+      - "8080:8000"
+    depends_on:
+      - redis
+
+  waf:
+    image: nginx:latest
+    ports:
+      - "8001:80"
+    volumes:
+      - ./conf.d:/etc/nginx/conf.d
+      - ./nginx.conf:/etc/nginx/nginx.conf
+      - ./website-frontend/build:/usr/share/nginx/html/frontend
+      - ./website-backend/403.html:/usr/share/nginx/html/403.html
+      - ./website-backend/Images:/usr/share/nginx/html/Images
+    depends_on:
+      - web
+
+  redis:
+    image: redis/redis-stack-server:latest
+    ports:
+      - "6380:6379"

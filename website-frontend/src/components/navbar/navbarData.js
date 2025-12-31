@@ -1,0 +1,202 @@
+export const navbarData = [
+    {
+        id: 1,
+        name: "Home",
+        path: "/",
+    },
+    {
+        id: 2,
+        name: "About Us",
+        path: "/about",
+    },
+    {
+        id: 3,
+        name: "Services",
+        path: "/services",
+        subMenu: [
+            {
+                id: 1,
+                name: "Credentials",
+                path: "/credentials",
+                view: "stakeholder",
+                type: "internal",
+            },
+            {
+                id: 2,
+                name: "Enrollment",
+                path: "/enrollment",
+                view: "stakeholder",
+                type: "internal",
+            },
+            {
+                id: 3,
+                name: "authentication",
+                path: "/authentication",
+                view: "stakeholder",
+                type: "internal",
+            },
+            {
+                id: 4,
+                name: "card-print",
+                path: "/cardprint",
+                view: "stakeholder",
+                type: "internal",
+            },
+            {
+                id: 5,
+                name: "Update Your Fayda",
+                path: "/updateCenters",
+                view: "stakeholder",
+                type: "internal",
+            },
+            {
+                id: 6,
+                name: "Mesob",
+                path: "/mesob",
+                view: "stakeholder",
+                type: "internal",
+            },
+            {
+                id: 7,
+                name: "api",
+                path: "/api",
+                view: "law",
+                type: "internal",
+            },
+        ],
+    },
+    {
+        id: 4,
+        name: "Updates",
+        path: "/news",
+
+        subMenu: [
+            {
+                id: 1,
+                name: "News",
+                path: "/news",
+                view: "stakeholder",
+                type: "internal",
+            },
+
+            {
+                id: 2,
+                name: "Events",
+                path: "/events",
+                view: "stakeholder",
+                type: "internal",
+            },
+
+            {
+                id: 3,
+                name: "Media",
+                path: "/media",
+                view: "stakeholder",
+                type: "internal",
+            },
+            {
+                id: 4,
+                name: "Vacancies",
+                path: "/career",
+                view: "citizen",
+                type: "internal",
+            },
+            {
+                id: 5,
+                name: "Podcast",
+                path: "/podcast",
+                view: "citizen",
+                type: "internal",
+            },
+            {
+                id: 6,
+                name: "Tender",
+                path: "/tender",
+                view: "citizen",
+                type: "internal",
+            },
+        ],
+    },
+    {
+        id: 5,
+        name: "FAQ",
+        path: "/faq",
+    },
+    {
+        id: 6,
+        name: "Resources",
+        path: "/resources",
+
+        subMenu: [
+            {
+                id: 1,
+                name: "MOU",
+                path: "/mou",
+                view: "stakeholder",
+                type: "internal",
+            },
+            {
+                id: 2,
+                name: "Decks",
+                path: "/decks",
+                view: "stakeholder",
+                type: "internal",
+            },
+
+            {
+                id: 3,
+                name: "Policies",
+                path: "/policies",
+                view: "stakeholder",
+                type: "internal",
+            },
+            {
+                id: 4,
+                name: "Strategies",
+                path: "/strategies",
+                view: "stakeholder",
+                type: "internal",
+            },
+            {
+                id: 5,
+                name: "Manuals",
+                path: "/manuals",
+                view: "law",
+                type: "internal",
+            },
+            {
+                id: 6,
+                name: "Publications",
+                path: "/documents",
+                view: "stakeholder",
+                type: "internal",
+            },
+            {
+                id: 7,
+                name: "Specifications",
+                path: "/nidspecifications",
+                view: "stakeholder",
+                type: "internal",
+            },
+            {
+                id: 8,
+                name: "Law",
+                path: "/law",
+                view: "law",
+                type: "internal",
+            },
+            {
+                id: 9,
+                name: "worldbank",
+                path: "/worldbank",
+                view: "law",
+                type: "internal",
+            },
+        ],
+    },
+    {
+        id: 7,
+        name: "Contact Us",
+        path: "/contact",
+    },
+];
